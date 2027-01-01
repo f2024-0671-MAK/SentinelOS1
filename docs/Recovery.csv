@@ -1,0 +1,70 @@
+﻿ID,Timestamp,Event Description
+69,2026-12-22 23:38:29,Automatic recovery ENABLED
+68,2026-12-22 23:38:29,Monitoring stopped for PID 4534
+67,2026-12-22 23:38:25,Recovery disabled. No restart scheduled.
+66,2026-12-22 23:38:25,Simulating crash for PID 4534
+65,2026-12-22 23:38:23,Automatic recovery DISABLED
+64,2026-12-22 23:38:05,Monitoring started for PID 4534
+63,2026-12-22 23:37:51,Monitoring stopped for PID 4527
+62,2026-12-22 23:37:42,Monitoring started for PID 4527
+61,2026-12-22 23:36:23,Monitoring stopped for PID 4520
+60,2026-12-22 23:36:23,Restart limit reached for PID 4520
+59,2026-12-22 23:36:22,Simulating crash for PID 4520
+58,2026-12-22 23:36:14,Restart attempts: 3/3
+57,2026-12-22 23:36:14,RESTARTED - Old PID: 4515 New PID: 4520
+56,2026-12-22 23:36:11,Restart scheduled in 3 seconds
+55,2026-12-22 23:36:11,CRASH DETECTED - PID 4515
+54,2026-12-22 23:36:10,Simulating crash for PID 4515
+53,2026-12-22 23:36:04,Restart attempts: 2/3
+52,2026-12-22 23:36:04,RESTARTED - Old PID: 4514 New PID: 4515
+51,2026-12-22 23:36:01,Restart scheduled in 3 seconds
+50,2026-12-22 23:36:01,CRASH DETECTED - PID 4514
+49,2026-12-22 23:36:00,Simulating crash for PID 4514
+48,2026-12-22 23:35:50,Restart attempts: 1/3
+47,2026-12-22 23:35:50,RESTARTED - Old PID: 4511 New PID: 4514
+46,2026-12-22 23:35:46,Restart scheduled in 3 seconds
+45,2026-12-22 23:35:46,CRASH DETECTED - PID 4511
+44,2026-12-22 23:35:45,Simulating crash for PID 4511
+43,2026-12-22 23:35:21,Monitoring started for PID 4511
+42,2026-12-22 23:27:18,Monitoring started for PID 4251
+41,2026-12-22 23:16:23,Restart attempts: 1/3
+40,2026-12-22 23:16:23,RESTARTED - Old PID: 3913 New PID: 3916
+39,2026-12-22 23:16:20,Restart scheduled in 3 seconds
+38,2026-12-22 23:16:20,CRASH DETECTED - PID 3913
+37,2026-12-22 23:16:20,Simulating crash for PID 3913
+36,2026-12-22 23:15:48,Monitoring started for PID 3913
+35,2026-12-22 23:00:44,CPU RECOVERY: PID 3271 priority reduced to nice 10
+34,2026-12-22 23:00:35,High RAM detected: PID 3271 - 650.00 MiB
+33,2026-12-22 23:00:34,SIMULATION: PID 3271 RAM set to 650 MiB for 70 seconds
+32,2026-12-22 23:00:33,High CPU detected: PID 3271 - 98.0%
+31,2026-12-22 23:00:32,SIMULATION: PID 3271 CPU set to 98% for 40 seconds
+30,2026-12-22 22:59:59,Restart attempts: 2/3
+29,2026-12-22 22:59:59,RESTARTED - Old PID: 3268 New PID: 3271
+28,2026-12-22 22:59:55,Restart scheduled in 3 seconds
+27,2026-12-22 22:59:55,CRASH DETECTED - PID 3268
+26,2026-12-22 22:59:55,Simulating crash for PID 3268
+25,2026-12-22 22:59:45,Restart attempts: 1/3
+24,2026-12-22 22:59:45,RESTARTED - Old PID: 3265 New PID: 3268
+23,2026-12-22 22:59:45,CPU simulation ended: PID 3264
+22,2026-12-22 22:59:42,Restart scheduled in 3 seconds
+21,2026-12-22 22:59:42,CRASH DETECTED - PID 3265
+20,2026-12-22 22:59:41,RAM RECOVERY: PID 3265 exceeded memory threshold
+19,2026-12-22 22:59:25,High RAM detected: PID 3265 - 650.00 MiB
+18,2026-12-22 22:59:24,SIMULATION: PID 3265 RAM set to 650 MiB for 70 seconds
+17,2026-12-22 22:59:16,CPU RECOVERY: PID 3264 priority reduced to nice 10
+16,2026-12-22 22:59:10,Monitoring started for PID 3265
+15,2026-12-22 22:59:05,High CPU detected: PID 3264 - 98.0%
+14,2026-12-22 22:59:04,SIMULATION: PID 3264 CPU set to 98% for 40 seconds
+13,2026-12-22 22:58:58,Monitoring started for PID 3264
+12,2026-12-22 22:58:18,Restart delay: 3 seconds
+11,2026-12-22 22:58:18,RAM threshold: 400 MiB
+10,2026-12-22 22:58:18,CPU threshold: 80%
+9,2026-12-22 22:58:18,Recovery policies updated successfully
+8,2026-12-22 22:47:39,Monitoring stopped for PID 2908
+7,2026-12-22 22:47:36,Restart attempts: 1/3
+6,2026-12-22 22:47:36,RESTARTED - Old PID: 2903 New PID: 2908
+5,2026-12-22 22:47:31,Restart scheduled in 5 seconds
+4,2026-12-22 22:47:31,CRASH DETECTED - PID 2903
+3,2026-12-22 22:47:31,Simulating crash for PID 2903
+2,2026-12-22 22:46:56,Monitoring started for PID 2903
+1,2026-12-22 22:43:13,SentinelOS database test
